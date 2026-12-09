@@ -17,7 +17,8 @@ same way.
 | 1 | `stage-1-check/` | Room noise and the four open strings at one dynamic level, three takes each | 15 wav | 10.1 min |
 | 2 | `stage-2-tone/` | The four open strings at three levels of force, three stopped positions per string, techniques and pieces | 118 wav | 17.3 min |
 
-133 files in all, 451 MB.
+133 audio files, 451 MB. Together with the session notes and the manifests
+that go with each batch, the repository holds 158 files.
 
 **Stage one was a check on the recording conditions.** Four open strings at
 one dynamic level, each struck three times, in three separate takes of the
@@ -128,7 +129,8 @@ CC BY 4.0. See `LICENSE`.
 | 一 | `stage-1-check/` | 底噪加四根空弦单一力度，每弦三次，三套重复 | 15 wav | 10.1 分钟 |
 | 二 | `stage-2-tone/` | 四根空弦三档力度、每弦三个按弦位置、技法与乐句 | 118 wav | 17.3 分钟 |
 
-合计 133 个文件，451 MB。
+音频 133 个，451 MB。加上每批自带的录制记录与切分清单，仓库里一共是 158
+个文件。
 
 **第一阶段是试录检查。** 四根空弦单一力度，每弦弹三次，同一组录三套。它要确认的是麦克风摆位、房间和增益对不对，确认之后才录别的，同时也是第一次看到这把琴的声音。
 
