@@ -7,18 +7,19 @@ The instrument is a single Dalbergia cochinchinensis Pipa. Everything here
 was recorded on it with a Zoom H6 at 48 kHz, 24 bit, stereo, with no
 normalisation, denoising or other processing applied to the files.
 
-## The two stages
+## The three stages
 
-The recordings were made in two stages, and the repository is organised the
+The recordings were made in three stages, and the repository is organised the
 same way.
 
 | | Stage | Content | Files | Length |
 |---|---|---|---|---|
 | 1 | `stage-1-check/` | Room noise and the four open strings at one dynamic level, three takes each | 15 wav | 10.1 min |
 | 2 | `stage-2-tone/` | The four open strings at three levels of force, three stopped positions per string, techniques and pieces | 118 wav | 17.3 min |
+| 3 | `stage-3-position/` | A clean run through the position ladder, all four strings at each position, from the open strings to position 24 | 132 wav | 17.2 min |
 
-133 audio files, 451 MB. Together with the session notes and the manifests
-that go with each batch, the repository holds 158 files.
+265 audio files, 744 MB. Together with the session notes, the manifests and
+the stage notes, the repository holds 305 files.
 
 **Stage one was a check on the recording conditions.** Four open strings at
 one dynamic level, each struck three times, in three separate takes of the
@@ -43,6 +44,16 @@ Each of the ten directories carries its own `session.md` with the recording
 setup, the splitting rule and the measurements taken from it, and a
 `manifest.json` with the onset, the boundaries, the length, the peak and the
 RMS of every file.
+
+**Stage three was the position ladder.** Six batches in ZOOM0041–ZOOM0046 walk
+from the open strings through the stopped positions to position 24, all four
+strings at each stop, three notes per string. The higher positions are the
+densest set of samples of how a stopped note dies away. Three takes that the
+player left out are not in the set: an incomplete group at the end of 0041,
+the first take of the fourth string at position 15 in 0044, and a spoiled note
+at the end of 0045. The room file is from the head of 0044. Gain 7 was used
+again, but these are single notes rather than sweeps, and none of the six
+batches clipped.
 
 The string numbers in the file names run from thin to thick: `s1` is the Zi
 string at 220.00 Hz, `s4` is the Chan string at 110.00 Hz. The engine numbers
@@ -76,7 +87,7 @@ because what sets the rate is the tension in the string and not how much of
 it is left to speak. A note a fifth above the open string falls about 1.2
 times as fast, a twelfth about 1.35 times and two octaves about 1.6 times.
 
-## The two stages do not fit each other
+## The three stages do not all fit each other
 
 The pluck point moved between the stages, from about 0.145 of the speaking
 length in the first to about 0.18 in the second. The comb notch that the
@@ -102,7 +113,11 @@ leaves behind.
 The stage one files are the ones that were cut by the timestamps of the
 announcements and hold three notes each. The stage two files were cut into
 single notes, mostly by finding the peak of a 20 ms RMS envelope and taking
-0.30 s before it and 8.00 s after it.
+0.30 s before it and 8.00 s after it. Stage three did the same on onsets
+detected from the envelope, and assigned the position to a whole group of
+twelve by harmonic matching rather than reading the fundamental of each note:
+the fundamental is often masked by the second and third partials, which would
+put the position one or two octaves too high.
 
 Also absent are the fitting artefacts and the listening comparisons, which
 belong with the code rather than with the data.
@@ -120,16 +135,17 @@ CC BY 4.0. See `LICENSE`.
 
 乐器是一把交趾黄檀琵琶，全部录音用 Zoom H6 录制，48 kHz、24 bit、立体声，文件未做归一化、降噪或任何其他处理。
 
-## 两个阶段
+## 三个阶段
 
-录音分两个阶段做的，仓库也按这个组织。
+录音分三个阶段做的，仓库也按这个组织。
 
 | | 阶段 | 内容 | 文件数 | 时长 |
 |---|---|---|---|---|
 | 一 | `stage-1-check/` | 底噪加四根空弦单一力度，每弦三次，三套重复 | 15 wav | 10.1 分钟 |
 | 二 | `stage-2-tone/` | 四根空弦三档力度、每弦三个按弦位置、技法与乐句 | 118 wav | 17.3 分钟 |
+| 三 | `stage-3-position/` | 沿把位阶梯完整走一遍，每个把位四根弦都弹到，从空弦到品24 | 132 wav | 17.2 分钟 |
 
-音频 133 个，451 MB。加上每批自带的录制记录与切分清单，仓库里一共是 158
+音频 265 个，744 MB。加上各批的录制记录、切分清单和阶段说明，仓库里一共是 305
 个文件。
 
 **第一阶段是试录检查。** 四根空弦单一力度，每弦弹三次，同一组录三套。它要确认的是麦克风摆位、房间和增益对不对，确认之后才录别的，同时也是第一次看到这把琴的声音。
@@ -149,6 +165,8 @@ CC BY 4.0. See `LICENSE`.
 
 十个目录各自带 `session.md`，写着录音设置、切分口径和从这批录音里量出的结果；`manifest.json` 记着每个文件的起音时刻、切分边界、时长、峰值与 RMS。
 
+**第三阶段是把位阶梯。** ZOOM0041–0046 六批从空弦走到品24，每个把位四根弦都弹到、每弦三音。高把位是按弦音衰减最密的一组取样。口述不要的三处没有纳入：0041 末尾不成组的一弦三相5、0044 品15 四弦的第一个音、0045 末尾弹坏的 1 音。环境音取自 0044 开头。这批仍用刻度 7，但只有单音弹挑、没有扫弦，六批全部零削波。
+
 文件名里的弦号由细到粗：`s1` 是子弦 220.00 Hz，`s4` 是缠弦 110.00 Hz。引擎里的编号方向相反，`s1` 在那边是 string 3，`s4` 是 string 0。
 
 ## 这些录音用在拟合的哪里
@@ -163,7 +181,7 @@ App 里的波导模型是从它们拟合出来的。测量结果有四件事，�
 
 **按弦音比空弦衰减得快**，速度跟把位的对数成正比，而不是跟把位本身成正比，因为决定它的是弦的张力，不是还剩多长一段在响。比空弦高五度的音约快 1.2 倍，十二度约 1.35 倍，两个八度约 1.6 倍。
 
-## 两个阶段的参数互相套不上
+## 三个阶段的参数不完全通用
 
 两次录音的拨弦位置不同，第一阶段约 0.145 个发声音长，第二阶段约 0.18。拨弦位置刻出的梳状零点太深，两套参数各自在拟合它的那批上更好：第一阶段那批上第一批参数得 72.0、第二批得 84.5，第二阶段那批上则是 88.7 和 42.0。
 
@@ -173,7 +191,7 @@ App 里的波导模型是从它们拟合出来的。测量结果有四件事，�
 
 原始录音不在这个仓库里。每份原件在每组弹奏前都有一段报幕，那不是可以公开的东西。切分后的文件从报幕结束之后开始，报幕不在其中：量切分文件的包络起伏，最大是 15 dB，而报幕实测是 22 到 26 dB；而且没有一个文件同时具备语音会留下的包络起伏与低频集中。
 
-第一阶段的文件是按报幕时间戳切出来的，每份装着三个音。第二阶段的文件切成了单音，多数是用 20 ms RMS 包络找主峰，取主峰前 0.30 秒到主峰后 8.00 秒。
+第一阶段的文件是按报幕时间戳切出来的，每份装着三个音。第二阶段的文件切成了单音，多数是用 20 ms RMS 包络找主峰，取主峰前 0.30 秒到主峰后 8.00 秒。第三阶段同样按包络起音切分，但品号是对每 12 个音一整组做谐波匹配定出来的，而不是逐音读主频——基频常被二、三次谐波盖过，逐音读会把品号读高一到两个八度。
 
 拟合过程的中间产物与试听对比文件也不在这里，它们属于代码那一侧。
 
