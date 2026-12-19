@@ -7,6 +7,19 @@ The instrument is a single Dalbergia cochinchinensis Pipa. Everything here
 was recorded on it with a Zoom H6 at 48 kHz, 24 bit, stereo, with no
 normalisation, denoising or other processing applied to the files.
 
+## How the repositories fit together
+
+| Repository | What it is | What it takes from here |
+|---|---|---|
+| `ElectricPipa-Recordings` (this repository) | The measurement source: 265 cut wav files, three stages, CC BY 4.0 | — |
+| [ElectricPipa](https://github.com/ZehuiWU2009/ElectricPipa) | The iOS app, its real-time engines and the 3DGS viewer | Stages 1–2 fitted the waveguide and the app's measured modal engine; stage 3 is not shipped in the app |
+| [ElectricPipa-Modal](https://github.com/ZehuiWU2009/ElectricPipa-Modal) | My modal-fitting and attack-enhancement work: two fitted kits (`ElectricPipaKit` 1.x and 2.0.0) plus the offline attack-enhancement experiments | Stage 3 only (ZOOM0041–0046). The 2.0.0 kit and the experiments study the separate `ElectricPipaKit-2.0.0` kit, **not** the app's shipped engine, and nothing in them is merged back into the app or changes this dataset |
+
+The stage-3 splits are the common input to the `ElectricPipaKit-2.0.0` fitting
+and to the attack-enhancement experiments in `ElectricPipa-Modal`: 131 single
+notes plus one room file at 11 positions, with 44 measured anchors. The app's current engine is a different voice, fitted
+from stages 1–2 and playing recorded-note anchors.
+
 ## The three stages
 
 The recordings were made in three stages, and the repository is organised the
@@ -119,8 +132,9 @@ twelve by harmonic matching rather than reading the fundamental of each note:
 the fundamental is often masked by the second and third partials, which would
 put the position one or two octaves too high.
 
-Also absent are the fitting artefacts and the listening comparisons, which
-belong with the code rather than with the data.
+Also absent are the fitting artefacts and the listening comparisons; they
+belong on the code and research side. Attack-related intermediate data and
+comparison clips live in `ElectricPipa-Modal`, not here.
 
 ## Licence
 
@@ -134,6 +148,16 @@ CC BY 4.0. See `LICENSE`.
 [ElectricPipa](https://github.com/ZehuiWU2009/ElectricPipa) 里的物理模型。
 
 乐器是一把交趾黄檀琵琶，全部录音用 Zoom H6 录制，48 kHz、24 bit、立体声，文件未做归一化、降噪或任何其他处理。
+
+## 三个仓库之间的关系
+
+| 仓库 | 定位 | 从本库取用什么 |
+|---|---|---|
+| `ElectricPipa-Recordings`（本仓库） | 实测来源：265 个切分 wav、三个阶段，CC BY 4.0 | — |
+| [ElectricPipa](https://github.com/ZehuiWU2009/ElectricPipa) | iOS App、实时合成内核与三维泼溅观琴页 | 阶段一、二用于拟合波导与 App 的实测模态音色；阶段三不随 App 发布 |
+| [ElectricPipa-Modal](https://github.com/ZehuiWU2009/ElectricPipa-Modal) | 我的模态拟合与起音增强工作：两代拟合套件（`ElectricPipaKit` 1.x 与 2.0.0）加上离线起音增强实验 | 只用阶段三（ZOOM0041–0046）；2.0.0 套件与起音实验的研究对象是独立的 `ElectricPipaKit-2.0.0` 参数包，**不是** App 当前内核，成果不回灌 App，也不改动本数据集 |
+
+阶段三的切分文件同时是 `ElectricPipaKit-2.0.0` 拟合与 `ElectricPipa-Modal` 起音实验的共同输入：11 个把位、131 个单音加 1 个环境音，其中 44 个实测锚点。App 当前音色是另一条线，由阶段一、二拟合并直接播放其中的录音锚点。
 
 ## 三个阶段
 
@@ -193,7 +217,7 @@ App 里的波导模型是从它们拟合出来的。测量结果有四件事，�
 
 第一阶段的文件是按报幕时间戳切出来的，每份装着三个音。第二阶段的文件切成了单音，多数是用 20 ms RMS 包络找主峰，取主峰前 0.30 秒到主峰后 8.00 秒。第三阶段同样按包络起音切分，但品号是对每 12 个音一整组做谐波匹配定出来的，而不是逐音读主频——基频常被二、三次谐波盖过，逐音读会把品号读高一到两个八度。
 
-拟合过程的中间产物与试听对比文件也不在这里，它们属于代码那一侧。
+拟合过程的中间产物与试听对比文件也不在这里，它们属于代码与研究侧；起音相关的中间数据与对比音频在 `ElectricPipa-Modal`。
 
 ## 许可
 
